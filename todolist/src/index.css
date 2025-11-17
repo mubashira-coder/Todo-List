@@ -1,0 +1,11 @@
+body{
+    background-color: antiquewhite;
+}
+.add-btn{
+    color: black;
+    background-color: green;
+}
+.delet-btn{
+    color: black;
+    background-color: rgb(246, 6, 6);
+}
